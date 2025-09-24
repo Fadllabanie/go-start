@@ -1,0 +1,42 @@
+{
+  "name": "go-start-boilerplate",
+  "version": "1.0.0",
+  "description": "Go boilerplate with Laravel-like structure",
+  "scripts": {
+    "start": "make start",
+    "dev": "make dev",
+    "dev-auto": "make dev-auto",
+    "setup-db": "make setup-db",
+    "build": "make build",
+    "run": "make run",
+    "clean": "make clean",
+    "kill-port": "make kill-port",
+    "test": "make test",
+    "mod": "make mod",
+    "deps": "make deps",
+    "fmt": "make fmt",
+    "vet": "make vet",
+    "check": "make check",
+    "install": "make install"
+  },
+  "keywords": [
+    "go",
+    "gin",
+    "boilerplate",
+    "api",
+    "mysql",
+    "gorm",
+    "hot-reload"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "gin": "v1.9.1",
+    "godotenv": "v1.5.1",
+    "gorm": "v1.25.5",
+    "mysql-driver": "v1.5.2"
+  },
+  "devDependencies": {
+    "air": "latest"
+  }
+}
